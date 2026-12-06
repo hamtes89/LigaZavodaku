@@ -1,7 +1,7 @@
 {
     "name": "Liga závoďáků",
     "short_name": "Liga závoďáků",
-    "start_url": "./index.html",
+    "start_url": "./liga_zavodaku.html",
     "display": "standalone",
     "background_color": "#f3f4f6",
     "theme_color": "#15803d",
